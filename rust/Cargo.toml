@@ -10,5 +10,5 @@ authors = ["Frank Denis <github@pureftpd.org>"]
 include = ["/src/**/*.rs", "/README.md", "/LICENSE"]
 
 [dependencies]
-libsodium-rs = "0.2.1"
+libsodium-rs = "0.2.6"
 ct-codecs = { version = "1.1", features = ["std"] }
