@@ -2,7 +2,7 @@
 name = "proxy-signatures"
 description = "Proxy signatures with delegation by warrant"
 license = "MIT"
-version = "0.2.0"
+version = "0.2.1"
 edition = "2021"
 repository = "https://github.com/jedisct1/rust-proxy-signatures"
 readme = "README.md"
