@@ -7,6 +7,7 @@ edition = "2021"
 repository = "https://github.com/jedisct1/rust-proxy-signatures"
 readme = "README.md"
 authors = ["Frank Denis <github@pureftpd.org>"]
+include = ["/src/**/*.rs", "/README.md", "/LICENSE"]
 
 [dependencies]
 libsodium-rs = "0.2.1"
